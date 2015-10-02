@@ -112,3 +112,7 @@ how to retrieve the WebSocket instance related to the connection received in net
 * how to correlate the object received by the network monitoring feature (which should be an object with the nsIChannel if I'm not wrong) and the WebSocket object which generated the request?
 
 * in alternative to the CallWatchActor, how about an interface, available only to the privileged code, which helps us to install our instrumentation event handlers (something like ws.QueryInterface(Ci.nsIWebSocketDevtoolMonitor)?)
+
+### WebRTC
+* [Bug 1210147](https://bugzilla.mozilla.org/show_bug.cgi?id=1210147) - Inspect WebRTC Data Channels (@Transport level) in a tab
+* 
