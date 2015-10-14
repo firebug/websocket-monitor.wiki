@@ -7,4 +7,4 @@ Collected feedback from users:
 * Support keyboard navigation in the Web Socket panel (e.g. up/down on web socket messages)
 
 
-Are you missing a feature? Create [a report](https://github.com/firebug/websocket-monitor/issues)
+Are you missing a feature? Create [a report](https://github.com/firebug/websocket-monitor/issues).
