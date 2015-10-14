@@ -9,7 +9,7 @@ WebSocket monitor is a Firefox extension that can be used to monitor WebSocket c
 * Get summary data
 * Support for standard developer tools themes (Light, Dark and Firebug).
 
-Are you missing a feature? Create [a report](https://github.com/firebug/websocket-monitor/issues)
+Are you missing a feature? Create [a report](https://github.com/firebug/websocket-monitor/issues).
 
 ![socket io](https://cloud.githubusercontent.com/assets/37785/10099222/d7392a48-6387-11e5-89a8-1cd7c8ed8393.png)
 
