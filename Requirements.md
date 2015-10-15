@@ -38,6 +38,7 @@ List of existing bugzilla reports
 * Axel: [Bug 1203308](https://bugzilla.mozilla.org/show_bug.cgi?id=1203308) US: websocket connections discovery across a tab
 * Axel: [Bug 1197900](https://bugzilla.mozilla.org/show_bug.cgi?id=1197900) Protocol parsers for protocol upgraded websocket connections
 * [Bug 1103189](https://bugzilla.mozilla.org/show_bug.cgi?id=1103189) WebSockets should allow developer tools code to observe socket activity
+* Andrea [Bug 1215092](https://bugzilla.mozilla.org/show_bug.cgi?id=1215092) - WebSocketFrameService should be used for WebSocket discovering 
 
 ### Articles
 * [Inspecting WebSocket Traffic with Chrome Developer Tools](http://blog.kaazing.com/2012/05/09/inspecting-websocket-traffic-with-chrome-developer-tools/)
