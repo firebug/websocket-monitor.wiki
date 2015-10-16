@@ -40,13 +40,12 @@ There is a quick summary displayed at the bottom of the frame list.
 ![wsm5](https://cloud.githubusercontent.com/assets/37785/10535702/56420c16-73e5-11e5-866f-30249c3182ff.png)
 
 # Themes
-Both built-in DevTools themes (Dark and Light) are supported.
+Both built-in DevTools themes (Dark and Light) are supported. If you have [Firebug 3](https://github.com/firebug/firebug.next/releases) (aka Firebug.next) installed you can also use Firebug theme.
 
+![wsm6](https://cloud.githubusercontent.com/assets/37785/10535725/88c22b4e-73e5-11e5-8b96-a4fd81077ffa.png)
 
+![wsm7](https://cloud.githubusercontent.com/assets/37785/10535735/a2e5e628-73e5-11e5-949f-395fce7f7560.png)
 
 # Socket.IO Support
 
 # Table and List Perspectives
-
-
-![socket io](https://cloud.githubusercontent.com/assets/37785/10099222/d7392a48-6387-11e5-89a8-1cd7c8ed8393.png)
