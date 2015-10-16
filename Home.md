@@ -23,7 +23,7 @@ It's possible to inspect all sent and received WS frames. The extension visualiz
 * Select a frame in the list of frames
 * All details are displayed on the right side
 
-![wsm1](https://cloud.githubusercontent.com/assets/37785/10535639/c11fda5a-73e4-11e5-812d-cccf486c8477.png)
+![wsm3](https://cloud.githubusercontent.com/assets/37785/10535661/e7d3f30c-73e4-11e5-92fe-fb86a2fc645b.png)
 
 # Frame Filtering
 The extension allows simple filtering of frames. It's possible to filter the list of frames using a keyword. Only frames that contains the keyword in the payload are displayed.
