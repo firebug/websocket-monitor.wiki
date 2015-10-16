@@ -37,6 +37,8 @@ There is a quick summary displayed at the bottom of the frame list.
 * Total size of transferred payload
 * Total time since the first frame
 
+![wsm5](https://cloud.githubusercontent.com/assets/37785/10535702/56420c16-73e5-11e5-866f-30249c3182ff.png)
+
 # Themes
 Both built-in DevTools themes (Dark and Light) are supported.
 
