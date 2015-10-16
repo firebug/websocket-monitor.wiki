@@ -15,7 +15,7 @@ Are you missing a feature? Create [a report](https://github.com/firebug/websocke
 # Start With WebSocket Monitor
 When you open Firefox developer Toolbox (press F12) you should see a new `Web Sockets` panel. Select the panel and open e.g. this simple [test page](http://janodvarko.cz/test/websockets/). Initiate web socket connection on the page and see list of frames appearing in the panel.
 
-![wsm-light-theme](https://cloud.githubusercontent.com/assets/37785/10246266/f8500e76-690f-11e5-8864-74c21c71f5b1.png)
+![wsm](https://cloud.githubusercontent.com/assets/37785/10535601/770dcd96-73e4-11e5-936d-1d0460c02f0d.png)
 
 # Frame Inspection
 It's possible to inspect all sent and received WS frames. The extension visualizes frame meta data as well as the payload.
@@ -23,11 +23,12 @@ It's possible to inspect all sent and received WS frames. The extension visualiz
 * Select a frame in the list of frames
 * All details are displayed on the right side
 
-![socket io](https://cloud.githubusercontent.com/assets/37785/10099222/d7392a48-6387-11e5-89a8-1cd7c8ed8393.png)
+![wsm1](https://cloud.githubusercontent.com/assets/37785/10535573/40066e98-73e4-11e5-986e-c49baf8d8cd1.png)
 
 # Frame Filtering
 The extension allows simple filtering of frames. It's possible to filter the list of frames using a keyword. Only frames that contains the keyword in the payload are displayed.
 
+![wsm2](https://cloud.githubusercontent.com/assets/37785/10535538/f25342fc-73e3-11e5-9892-c9f57b9bcbaf.png)
 
 # Summary Data
 There is a quick summary displayed at the bottom of the frame list. 
@@ -45,3 +46,5 @@ Both built-in DevTools themes (Dark and Light) are supported.
 
 # Table and List Perspectives
 
+
+![socket io](https://cloud.githubusercontent.com/assets/37785/10099222/d7392a48-6387-11e5-89a8-1cd7c8ed8393.png)
