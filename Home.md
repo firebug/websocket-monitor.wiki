@@ -3,17 +3,45 @@ WebSocket monitor is a Firefox extension that can be used to monitor WebSocket c
 * WebSocket monitor requires a platform support that isn't part of any standard release channel yet. You need to either manually apply patches from [bug 1203802](https://bugzilla.mozilla.org/show_bug.cgi?id=1203802) and build your own Firefox or download provided try builds, see [releases](https://github.com/firebug/websocket-monitor/releases).
 
 # Features
-* Displaying Web Sockets frames (both sent and received)
-* Inspection of frame payloads and meta data.
-* Filtering of displayed frames
-* Get summary data
-* Support for standard developer tools themes (Light, Dark and Firebug).
+* Frame Inspection
+* Frame Filtering
+* Summary Data
+* Themes
+* Socket.IO Support
+* Table and List Perspectives
 
 Are you missing a feature? Create [a report](https://github.com/firebug/websocket-monitor/issues).
 
-![socket io](https://cloud.githubusercontent.com/assets/37785/10099222/d7392a48-6387-11e5-89a8-1cd7c8ed8393.png)
+# Start With WebSocket Monitor
+When you open Firefox developer Toolbox (press F12) you should see a new `Web Sockets` panel. Select the panel and open e.g. this simple [test page](http://janodvarko.cz/test/websockets/). Initiate web socket connection on the page and see list of frames appearing in the panel.
 
 ![wsm-light-theme](https://cloud.githubusercontent.com/assets/37785/10246266/f8500e76-690f-11e5-8864-74c21c71f5b1.png)
 
-# Start With WebSocket Monitor
-When you open developer Toolbox (press F12) you should see a new `Web Sockets` panel. Select the panel and open e.g. this simple [test page](http://janodvarko.cz/test/websockets/). Initiate a web socket connection on the page and see list of frames appearing in the panel.
+# Frame Inspection
+It's possible to inspect all sent and received WS frames. The extension visualizes frame meta data as well as the payload.
+
+* Select a frame in the list of frames
+* All details are displayed on the right side
+
+![socket io](https://cloud.githubusercontent.com/assets/37785/10099222/d7392a48-6387-11e5-89a8-1cd7c8ed8393.png)
+
+# Frame Filtering
+The extension allows simple filtering of frames. It's possible to filter the list of frames using a keyword. Only frames that contains the keyword in the payload are displayed.
+
+
+# Summary Data
+There is a quick summary displayed at the bottom of the frame list. 
+
+* Number of frames in the list
+* Total size of transferred payload
+* Total time since the first frame
+
+# Themes
+Both built-in DevTools themes (Dark and Light) are supported.
+
+
+
+# Socket.IO Support
+
+# Table and List Perspectives
+
