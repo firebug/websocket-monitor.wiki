@@ -1,5 +1,7 @@
 WebSocket monitor is a Firefox extension that can be used to monitor WebSocket connections in Firefox. It allows to inspect all data sent and received.
 
+[Download](https://github.com/firebug/websocket-monitor/releases)
+
 ### Prerequisites
 
 * WebSocket monitor requires a platform support that isn't part of any standard release channel yet. You need to either manually apply patches from [bug 1203802](https://bugzilla.mozilla.org/show_bug.cgi?id=1203802) and build your own Firefox or download provided try builds, see [releases](https://github.com/firebug/websocket-monitor/releases).
