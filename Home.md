@@ -9,6 +9,7 @@ WebSocket monitor is a Firefox extension that can be used to monitor WebSocket c
 * Themes
 * Socket.IO Support
 * Table and List Perspectives
+* Inline Data Preview
 
 Are you missing a feature? Create [a report](https://github.com/firebug/websocket-monitor/issues).
 
@@ -42,7 +43,13 @@ There is a quick summary displayed at the bottom of the frame list.
 ## Themes
 Both built-in DevTools themes (Dark and Light) are supported. If you have [Firebug 3](https://github.com/firebug/firebug.next/releases) (aka Firebug.next) installed you can also use Firebug theme.
 
+* Firebug Theme
+* Light Theme
+* Dark Theme
+
 ![wsm6](https://cloud.githubusercontent.com/assets/37785/10535725/88c22b4e-73e5-11e5-8b96-a4fd81077ffa.png)
+
+![wsm](https://cloud.githubusercontent.com/assets/37785/10535601/770dcd96-73e4-11e5-936d-1d0460c02f0d.png)
 
 ![wsm7](https://cloud.githubusercontent.com/assets/37785/10535735/a2e5e628-73e5-11e5-949f-395fce7f7560.png)
 
@@ -54,4 +61,13 @@ Socket.IO library has an extra support. Payload of all frames is parsed and visu
 
 ![wsm8](https://cloud.githubusercontent.com/assets/37785/10535820/56a25002-73e6-11e5-866f-d4658249fb3e.png)
 
-# Table and List Perspectives
+## Table and List Perspectives
+There are two ways how to visualize frames. Apart from the tabular view (see screenshots above) there is also a list view that uses well know 'chat' approach (well known from various messengers).
+
+![wsm9](https://cloud.githubusercontent.com/assets/37785/10535902/1265a442-73e7-11e5-817b-a8cbac277c9a.png)
+
+## Inline Data Preview
+The List perspective offers also an inline data preview. You don't have to always select the frame and go to the side bar, just open the data directly in the frame.
+
+![wsm10](https://cloud.githubusercontent.com/assets/37785/10535939/77f1d84e-73e7-11e5-8e60-18b8ed09773b.png)
+
