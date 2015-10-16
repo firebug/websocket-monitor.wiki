@@ -12,12 +12,12 @@ WebSocket monitor is a Firefox extension that can be used to monitor WebSocket c
 
 Are you missing a feature? Create [a report](https://github.com/firebug/websocket-monitor/issues).
 
-# Start With WebSocket Monitor
+## Start With WebSocket Monitor
 When you open Firefox developer Toolbox (press F12) you should see a new `Web Sockets` panel. Select the panel and open e.g. this simple [test page](http://janodvarko.cz/test/websockets/). Initiate web socket connection on the page and see list of frames appearing in the panel.
 
 ![wsm](https://cloud.githubusercontent.com/assets/37785/10535601/770dcd96-73e4-11e5-936d-1d0460c02f0d.png)
 
-# Frame Inspection
+## Frame Inspection
 It's possible to inspect all sent and received WS frames. The extension visualizes frame meta data as well as the payload.
 
 * Select a frame in the list of frames
@@ -25,13 +25,13 @@ It's possible to inspect all sent and received WS frames. The extension visualiz
 
 ![wsm3](https://cloud.githubusercontent.com/assets/37785/10535661/e7d3f30c-73e4-11e5-92fe-fb86a2fc645b.png)
 
-# Frame Filtering
+## Frame Filtering
 The extension allows simple filtering of frames. It's possible to filter the list of frames using a keyword. Only frames that contains the keyword in the payload are displayed.
 
 ![wsm2](https://cloud.githubusercontent.com/assets/37785/10535628/a774e9ec-73e4-11e5-9bfb-da2e970a1371.png)
 
-# Summary Data
-There is a quick summary displayed at the bottom of the frame list. 
+## Summary Data
+There is a quick summary displayed at the bottom of the frame list.
 
 * Number of frames in the list
 * Total size of transferred payload
@@ -39,13 +39,19 @@ There is a quick summary displayed at the bottom of the frame list.
 
 ![wsm5](https://cloud.githubusercontent.com/assets/37785/10535702/56420c16-73e5-11e5-866f-30249c3182ff.png)
 
-# Themes
+## Themes
 Both built-in DevTools themes (Dark and Light) are supported. If you have [Firebug 3](https://github.com/firebug/firebug.next/releases) (aka Firebug.next) installed you can also use Firebug theme.
 
 ![wsm6](https://cloud.githubusercontent.com/assets/37785/10535725/88c22b4e-73e5-11e5-8b96-a4fd81077ffa.png)
 
 ![wsm7](https://cloud.githubusercontent.com/assets/37785/10535735/a2e5e628-73e5-11e5-949f-395fce7f7560.png)
 
-# Socket.IO Support
+## Socket.IO Support
+Socket.IO library has an extra support. Payload of all frames is parsed and visualized as an expandable tree.
+
+* Select a frame generated using Socket.IO
+* Check out the Socket.IO side-bar
+
+![wsm8](https://cloud.githubusercontent.com/assets/37785/10535820/56a25002-73e6-11e5-866f-d4658249fb3e.png)
 
 # Table and List Perspectives
