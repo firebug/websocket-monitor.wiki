@@ -3,13 +3,13 @@ WebSocket monitor is a Firefox extension that can be used to monitor WebSocket c
 * WebSocket monitor requires a platform support that isn't part of any standard release channel yet. You need to either manually apply patches from [bug 1203802](https://bugzilla.mozilla.org/show_bug.cgi?id=1203802) and build your own Firefox or download provided try builds, see [releases](https://github.com/firebug/websocket-monitor/releases).
 
 # Features
-* Frame Inspection
-* Frame Filtering
-* Summary Data
-* Themes
+* [Frame Inspection](https://github.com/firebug/websocket-monitor/wiki#frame-inspection)
+* [Frame Filtering](https://github.com/firebug/websocket-monitor/wiki#frame-filtering)
+* [Summary Data](https://github.com/firebug/websocket-monitor/wiki#summary-data)
+* [Themes](https://github.com/firebug/websocket-monitor/wiki#themes)
 * Socket.IO Support
-* Table and List Perspectives
-* Inline Data Preview
+* [Table and List Perspectives](https://github.com/firebug/websocket-monitor/wiki#table-and-list-perspectives)
+* [Inline Data Preview](https://github.com/firebug/websocket-monitor/wiki#inline-data-preview)
 
 Are you missing a feature? Create [a report](https://github.com/firebug/websocket-monitor/issues).
 
