@@ -6,5 +6,7 @@ Collected feedback from users:
 * Break on WebSocket.send/receive event plus support for conditional breakpoints (if the payload contains this string -> break, etc.)
 * Support keyboard navigation in the Web Socket panel (e.g. up/down on web socket messages)
 
-
 Are you missing a feature? Create [a report](https://github.com/firebug/websocket-monitor/issues).
+#### Related Reports
+* https://github.com/benfoxall/benfoxall.github.com/issues/52
+
