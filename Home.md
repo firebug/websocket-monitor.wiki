@@ -76,7 +76,7 @@ SockJS library is also supported. Payload of all frames is parsed and visualized
 * Select a frame generated using SockJS
 * Check out the SockJS side-bar
 
-![wsm-sockjs](https://cloud.githubusercontent.com/assets/37785/10789705/48704938-7d7f-11e5-848c-7e45358d23c8.png)
+![wsm-sockjs](https://cloud.githubusercontent.com/assets/37785/10789894/6e613ea8-7d80-11e5-95fb-c193a3280c47.png)
 
 ## JSON Support
 If the frame payload is formatted as pure JSON the monitor shows a side panel that visualizes it as an expandable tree (similarly to how Socket.IO and SockJS data are displayed).
