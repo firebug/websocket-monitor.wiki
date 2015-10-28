@@ -15,6 +15,7 @@ WebSocket monitor is a Firefox extension that can be used to monitor WebSocket c
 * [Summary Data](https://github.com/firebug/websocket-monitor/wiki#summary-data)
 * [Themes](https://github.com/firebug/websocket-monitor/wiki#themes)
 * [Socket.IO Support](https://github.com/firebug/websocket-monitor/wiki#socketio-support)
+* [SockJS Support](https://github.com/firebug/websocket-monitor/wiki#sockjs-support)
 * [Table and List Perspectives](https://github.com/firebug/websocket-monitor/wiki#table-and-list-perspectives)
 * [Inline Data Preview](https://github.com/firebug/websocket-monitor/wiki#inline-data-preview)
 
@@ -67,6 +68,14 @@ Socket.IO library has an extra support. Payload of all frames is parsed and visu
 * Check out the Socket.IO side-bar
 
 ![wsm8](https://cloud.githubusercontent.com/assets/37785/10535820/56a25002-73e6-11e5-866f-d4658249fb3e.png)
+
+## SockJS Support
+SockJS library is also supported. Payload of all frames is parsed and visualized as an expandable tree.
+
+* Select a frame generated using SockJS
+* Check out the SockJS side-bar
+
+![wsm-sockjs](https://cloud.githubusercontent.com/assets/37785/10789705/48704938-7d7f-11e5-848c-7e45358d23c8.png)
 
 ## Table and List Perspectives
 There are two ways how to visualize frames. Apart from the tabular view (see screenshots above) there is also a list view that uses well know 'chat' approach (well known from various messengers).
