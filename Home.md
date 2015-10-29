@@ -6,7 +6,7 @@ WebSocket monitor is a Firefox extension that can be used to monitor WebSocket c
 
 ### Prerequisites
 
-* WebSocket monitor requires a platform support that isn't part of any standard release channel yet. You need to either manually apply patches from [bug 1203802](https://bugzilla.mozilla.org/show_bug.cgi?id=1203802) and build your own Firefox or download provided try builds, see [releases](https://github.com/firebug/websocket-monitor/releases).
+* WebSocket monitor requires a Firefox 44 [nightly build](https://nightly.mozilla.org/)
 * The extension isn't signed, so you might need to set `xpinstall.signatures.required` pref to false.
 
 # Features
