@@ -19,6 +19,7 @@ WebSocket monitor is a Firefox extension that can be used to monitor WebSocket c
 * [JSON Support](https://github.com/firebug/websocket-monitor/wiki#json-support)
 * [Table and List Perspectives](https://github.com/firebug/websocket-monitor/wiki#table-and-list-perspectives)
 * [Inline Data Preview](https://github.com/firebug/websocket-monitor/wiki#inline-data-preview)
+* [Pause Monitoring](https://github.com/firebug/websocket-monitor/wiki#pause-monitoring)
 
 Are you missing a feature? Create [a report](https://github.com/firebug/websocket-monitor/issues).
 
@@ -90,4 +91,7 @@ There are two ways how to visualize frames. Apart from the tabular view (see scr
 The List perspective offers also an inline data preview. You don't have to always select the frame and go to the side bar, just open the data directly in the frame.
 
 ![wsm10](https://cloud.githubusercontent.com/assets/37785/10535939/77f1d84e-73e7-11e5-8e60-18b8ed09773b.png)
+
+## Pause Monitoring
+It's possible to pause/unpause monitoring of frames. Just click Pause button that is available on the toolbar within the WebSockets panel.
 
