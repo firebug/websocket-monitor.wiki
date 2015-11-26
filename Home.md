@@ -14,13 +14,15 @@ WebSocket monitor is an extension for Firefox developer tools that can be used t
 * [Frame Filtering](https://github.com/firebug/websocket-monitor/wiki#frame-filtering)
 * [Summary Data](https://github.com/firebug/websocket-monitor/wiki#summary-data)
 * [Themes](https://github.com/firebug/websocket-monitor/wiki#themes)
+* [Table and List Perspectives](https://github.com/firebug/websocket-monitor/wiki#table-and-list-perspectives)
+* [Inline Data Preview](https://github.com/firebug/websocket-monitor/wiki#inline-data-preview)
+* [Pause Monitoring](https://github.com/firebug/websocket-monitor/wiki#pause-monitoring)
+
+Supported Protocols:
 * [Socket.IO Support](https://github.com/firebug/websocket-monitor/wiki#socketio-support)
 * [SockJS Support](https://github.com/firebug/websocket-monitor/wiki#sockjs-support)
 * [JSON Support](https://github.com/firebug/websocket-monitor/wiki#json-support)
 * [WAMP Support](https://github.com/firebug/websocket-monitor/wiki#wamp-support)
-* [Table and List Perspectives](https://github.com/firebug/websocket-monitor/wiki#table-and-list-perspectives)
-* [Inline Data Preview](https://github.com/firebug/websocket-monitor/wiki#inline-data-preview)
-* [Pause Monitoring](https://github.com/firebug/websocket-monitor/wiki#pause-monitoring)
 
 Are you missing a feature? Create [a report](https://github.com/firebug/websocket-monitor/issues).
 
