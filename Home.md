@@ -17,6 +17,7 @@ WebSocket monitor is an extension for Firefox developer tools that can be used t
 * [Socket.IO Support](https://github.com/firebug/websocket-monitor/wiki#socketio-support)
 * [SockJS Support](https://github.com/firebug/websocket-monitor/wiki#sockjs-support)
 * [JSON Support](https://github.com/firebug/websocket-monitor/wiki#json-support)
+* [WAMP Support](https://github.com/firebug/websocket-monitor/wiki#wamp-support)
 * [Table and List Perspectives](https://github.com/firebug/websocket-monitor/wiki#table-and-list-perspectives)
 * [Inline Data Preview](https://github.com/firebug/websocket-monitor/wiki#inline-data-preview)
 * [Pause Monitoring](https://github.com/firebug/websocket-monitor/wiki#pause-monitoring)
@@ -82,8 +83,15 @@ SockJS library is also supported. Payload of all frames is parsed and visualized
 ## JSON Support
 If the frame payload is formatted as pure JSON the monitor shows a side panel that visualizes it as an expandable tree (similarly to how Socket.IO and SockJS data are displayed).
 
-## Table and List Perspectives
-There are two ways how to visualize frames. Apart from the tabular view (see screenshots above) there is also a list view that uses well know 'chat' approach (well known from various messengers).
+## WAMP Support
+WAMP (Web Application Messaging Protocol) is also supported. Payload of all WAMP frames is parsed and visualized as an expandable tree in WAMP side panel.
+
+* Select a frame using WAMP protocol
+* Check out the WAMP side-bar
+
+## Table and Chat Perspectives
+
+There are two ways how to visualize frames. Apart from the tabular view (see screenshots above) there is also a Chat view that uses well know 'user-chat' approach (used in various messengers).
 
 ![wsm9](https://cloud.githubusercontent.com/assets/37785/10535902/1265a442-73e7-11e5-817b-a8cbac277c9a.png)
 
