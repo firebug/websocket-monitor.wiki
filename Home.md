@@ -84,7 +84,7 @@ SockJS library is also supported. Payload of all frames is parsed and visualized
 If the frame payload is formatted as pure JSON the monitor shows a side panel that visualizes it as an expandable tree (similarly to how Socket.IO and SockJS data are displayed).
 
 ## WAMP Support
-WAMP (Web Application Messaging Protocol) is also supported. Payload of all WAMP frames is parsed and visualized as an expandable tree in WAMP side panel.
+[WAMP](http://wamp-proto.org/) (Web Application Messaging Protocol) is also supported. Payload of all WAMP frames is parsed and visualized as an expandable tree in WAMP side panel.
 
 * Select a frame using WAMP protocol
 * Check out the WAMP side-bar
