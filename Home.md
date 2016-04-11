@@ -67,7 +67,7 @@ Both built-in DevTools themes (Dark and Light) are supported. If you have [Fireb
 ![wsm7](https://cloud.githubusercontent.com/assets/37785/10535735/a2e5e628-73e5-11e5-949f-395fce7f7560.png)
 
 ## Socket.IO Support
-Socket.IO library has an extra support. Payload of all frames is parsed and visualized as an expandable tree.
+[Socket.IO](http://socket.io/) library has an extra support. Payload of all frames is parsed and visualized as an expandable tree.
 
 * Select a frame generated using Socket.IO
 * Check out the Socket.IO side-bar
@@ -75,7 +75,7 @@ Socket.IO library has an extra support. Payload of all frames is parsed and visu
 ![wsm8](https://cloud.githubusercontent.com/assets/37785/10535820/56a25002-73e6-11e5-866f-d4658249fb3e.png)
 
 ## SockJS Support
-SockJS library is also supported. Payload of all frames is parsed and visualized as an expandable tree.
+[SockJS](https://github.com/sockjs) library is also supported. Payload of all frames is parsed and visualized as an expandable tree.
 
 * Select a frame generated using SockJS
 * Check out the SockJS side-bar
