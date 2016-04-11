@@ -22,6 +22,7 @@ Supported Protocols:
 * [SockJS Support](https://github.com/firebug/websocket-monitor/wiki#sockjs-support)
 * [JSON Support](https://github.com/firebug/websocket-monitor/wiki#json-support)
 * [WAMP Support](https://github.com/firebug/websocket-monitor/wiki#wamp-support)
+* [MQTT Support](https://github.com/firebug/websocket-monitor/wiki#mqtt-support)
 
 Are you missing a feature? Create [a report](https://github.com/firebug/websocket-monitor/issues).
 
@@ -90,8 +91,10 @@ If the frame payload is formatted as pure JSON the monitor shows a side panel th
 * Select a frame using WAMP protocol
 * Check out the WAMP side-bar
 
-## Table and Chat Perspectives
+## MQTT Support
+[MQTT](http://mqtt.org/) is also supported. Binary payload of all MQTT frames is parsed and visualized as an expandable tree in MQTT side panel.
 
+## Table and Chat Perspectives
 There are two ways how to visualize frames. Apart from the tabular view (see screenshots above) there is also a Chat view that uses well know 'user-chat' approach (used in various messengers).
 
 ![wsm9](https://cloud.githubusercontent.com/assets/37785/10535902/1265a442-73e7-11e5-817b-a8cbac277c9a.png)
