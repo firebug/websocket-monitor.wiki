@@ -17,7 +17,7 @@ WebSocket monitor is an extension to Firefox developer tools that can be used to
 * [Inline Data Preview](https://github.com/firebug/websocket-monitor/wiki#inline-data-preview)
 * [Pause Monitoring](https://github.com/firebug/websocket-monitor/wiki#pause-monitoring)
 
-Supported Protocols:
+WebSocket Monitor can be used to track any WS connection, but following protocols have an extra support:
 * [Socket.IO Support](https://github.com/firebug/websocket-monitor/wiki#socketio-support)
 * [SockJS Support](https://github.com/firebug/websocket-monitor/wiki#sockjs-support)
 * [JSON Support](https://github.com/firebug/websocket-monitor/wiki#json-support)
