@@ -1,3 +1,5 @@
+This page is just for internal analyses
+
 This page serves as a central place for collecting information about required WebSocket platform API. The goal is extending RDP inspector to track also WebSocket connections and data sent over it.
 
 ### Requirements
