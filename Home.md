@@ -6,7 +6,7 @@ WebSocket monitor is an extension to Firefox developer tools that can be used to
 
 ### Prerequisites
 
-* WebSocket Monitor requires Firefox 44+
+* WebSocket Monitor requires Firefox; currently, versions 44 to 56 are supported.
 
 # Features
 * [Frame Inspection](https://github.com/firebug/websocket-monitor/wiki#frame-inspection)
